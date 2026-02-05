@@ -1,0 +1,28 @@
+cat > .gitignore << 'EOF'
+# python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# env / secrets
+.env
+.env.*
+*.key
+
+# logs
+*.log
+
+# RAG / LLM artifacts
+data/
+dataset/
+datasets/
+storage/
+vectorstore/
+chromadb/
+index/
+faiss_index/
+
+# notebooks output
+.ipynb_checkpoints/
+EOF

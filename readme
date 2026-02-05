@@ -1,0 +1,9 @@
+1️⃣ Bikin folder project
+mkdir nli_test
+cd nli_test
+
+2️⃣ Buat venv baru
+"C:\Users\admin\AppData\Local\Programs\Python\Python311\python.exe" -m venv .venv
+
+3️⃣ Aktifkan venv
+.venv\Scripts\activate
